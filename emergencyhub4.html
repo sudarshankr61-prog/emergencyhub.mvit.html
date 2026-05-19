@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hyper Emergency Command Center</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,sans-serif;
+}
+
+body{
+    background:#edf2f7;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(90deg,#8b0000,#c1121f);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:48px;
+}
+
+header p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#111;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:14px;
+    font-size:17px;
+}
+
+nav a:hover{
+    color:#ffb3c1;
+}
+
+/* HERO */
+
+.hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1200');
+
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:130px 20px;
+}
+
+.hero h2{
+    font-size:65px;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:24px;
+}
+
+/* SOS */
+
+.sos-box{
+    text-align:center;
+    margin-top:-50px;
+}
+
+.sos-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:30px 70px;
+    font-size:40px;
+    border-radius:20px;
+    cursor:pointer;
+    box-shadow:0 0 35px rgba(255,0,0,0.7);
+}
+
+.sos-btn:hover{
+    background:darkred;
+}
+
+/* ALERT */
+
+.alert{
+    width:92%;
+    margin:30px auto;
+    background:#fff3cd;
+    color:#856404;
+    padding:18px;
+    border-radius:12px;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* SECTION */
+
+.section{
+    padding:65px 20px;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:45px;
+    font-size:42px;
+}
+
+/* GRID */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    width:92%;
+    margin:auto;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.6;
+    margin-bottom:15px;
+    color:#555;
+}
+
+.card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#0077b6;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.card button:hover{
+    background:#023e8a;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+    width:92%;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 0 18px rgba(0,0,0,0.1);
+}
+
+.status{
+    padding:18px;
+    margin:15px 0;
+    border-radius:10px;
+    color:white;
+    font-weight:bold;
+}
+
+.green{background:#28a745;}
+.orange{background:#ff8800;}
+.red{background:#dc3545;}
+.blue{background:#0077b6;}
+
+/* FORMS */
+
+form{
+    width:90%;
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+input,textarea,select{
+    width:100%;
+    padding:15px;
+    margin:12px 0;
+    border-radius:10px;
+    border:1px solid #ccc;
+}
+
+.submit-btn{
+    background:#28a745;
+    color:white;
+    border:none;
+    width:100%;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.submit-btn:hover{
+    background:#218838;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:35px;
+    margin-top:50px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>🚨 Hyper Emergency Command Center</h1>
+
+<p>
+AI Powered Integrated Emergency Management & Disaster Response Ecosystem
+</p>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#dashboard">Live Dashboard</a>
+<a href="#medical">Medical ID</a>
+<a href="#report">Incident Report</a>
+<a href="#volunteer">Volunteers</a>
+<a href="#contacts">Contacts</a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h2>Protecting Lives in Every Emergency</h2>
+
+<p>
+Medical • Crime • Disaster • Mental Health • Rescue • AI Monitoring
+</p>
+
+</section>
+
+<!-- SOS -->
+
+<div class="sos-box">
+
+<button class="sos-btn" onclick="sos()">
+
+🚨 GLOBAL SOS
+
+</button>
+
+</div>
+
+<!-- ALERT -->
+
+<div class="alert">
+
+⚠️ AI ALERT :
+Heavy rainfall, road congestion, and flood risk detected near city zones.
+Emergency teams are on standby.
+
+</div>
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+
+<h2>All Emergency Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚑 AI Ambulance Dispatch</h3>
+<p>
+Nearest ambulance tracking with estimated arrival time and emergency routing.
+</p>
+<button onclick="ambulance()">Request Ambulance</button>
+</div>
+
+<div class="card">
+<h3>🏥 ICU & Oxygen Availability</h3>
+<p>
+Live hospital ICU bed, oxygen cylinder and ventilator monitoring system.
+</p>
+<button onclick="hospital()">Check Availability</button>
+</div>
+
+<div class="card">
+<h3>👮 Smart Crime Reporting</h3>
+<p>
+Anonymous crime reports with AI facial recognition and CCTV integration.
+</p>
+<button onclick="crime()">Report Crime</button>
+</div>
+
+<div class="card">
+<h3>🔥 Fire & Explosion Control</h3>
+<p>
+Rapid fire rescue coordination and industrial hazard response system.
+</p>
+<button onclick="fire()">Activate Fire Team</button>
+</div>
+
+<div class="card">
+<h3>🌊 Flood Emergency Management</h3>
+<p>
+Flood evacuation routes, shelter locations and rescue boat deployment.
+</p>
+<button onclick="flood()">Flood Assistance</button>
+</div>
+
+<div class="card">
+<h3>🌍 Earthquake Monitoring</h3>
+<p>
+Earthquake intensity alerts, structural safety guidance and rescue support.
+</p>
+<button onclick="earthquake()">Earthquake Support</button>
+</div>
+
+<div class="card">
+<h3>🌪 Cyclone & Tornado Response</h3>
+<p>
+Storm tracking, evacuation maps and emergency shelter guidance.
+</p>
+<button onclick="cyclone()">Cyclone Support</button>
+</div>
+
+<div class="card">
+<h3>🧠 Mental Health Crisis Support</h3>
+<p>
+Emergency counseling and suicide prevention assistance.
+</p>
+<button onclick="mental()">Get Support</button>
+</div>
+
+<div class="card">
+<h3>🩸 Blood & Organ Emergency</h3>
+<p>
+Instant blood donor matching and emergency organ transport coordination.
+</p>
+<button onclick="blood()">Find Donors</button>
+</div>
+
+<div class="card">
+<h3>📍 Live GPS & Family Tracking</h3>
+<p>
+Share live GPS with authorities and emergency contacts.
+</p>
+<button onclick="gps()">Share Location</button>
+</div>
+
+<div class="card">
+<h3>🚗 Highway & Vehicle Rescue</h3>
+<p>
+Vehicle breakdown support, towing and accident rescue management.
+</p>
+<button onclick="road()">Road Rescue</button>
+</div>
+
+<div class="card">
+<h3>🐾 Animal Rescue Operations</h3>
+<p>
+Wildlife rescue, pet emergency and disaster animal evacuation.
+</p>
+<button onclick="animal()">Animal Rescue</button>
+</div>
+
+<div class="card">
+<h3>⚡ Electrical Hazard Reporting</h3>
+<p>
+Dangerous electric poles, short circuits and transformer explosions.
+</p>
+<button onclick="power()">Report Hazard</button>
+</div>
+
+<div class="card">
+<h3>☢ Chemical & Gas Leak Emergency</h3>
+<p>
+Toxic leak detection and industrial disaster management system.
+</p>
+<button onclick="chemical()">Gas Leak Support</button>
+</div>
+
+<div class="card">
+<h3>📡 Emergency Drone Surveillance</h3>
+<p>
+AI drones for disaster monitoring and search operations.
+</p>
+<button onclick="drone()">Activate Drones</button>
+</div>
+
+<div class="card">
+<h3>🚨 Missing Person Tracking</h3>
+<p>
+Face recognition and public emergency missing-person assistance.
+</p>
+<button onclick="missing()">Search Missing Person</button>
+</div>
+
+<div class="card">
+<h3>🧒 Child Safety Emergency</h3>
+<p>
+Emergency support for lost children and abuse reporting.
+</p>
+<button onclick="child()">Child Protection</button>
+</div>
+
+<div class="card">
+<h3>👩 Women Safety Shield</h3>
+<p>
+Instant women safety alerts and nearby patrol dispatch.
+</p>
+<button onclick="women()">Women Safety</button>
+</div>
+
+<div class="card">
+<h3>🛰 Satellite Disaster Analytics</h3>
+<p>
+Satellite imagery for large-scale disaster prediction and response.
+</p>
+<button onclick="satellite()">View Analytics</button>
+</div>
+
+<div class="card">
+<h3>💊 Pharmacy & Medicine Locator</h3>
+<p>
+Locate pharmacies and emergency medicine suppliers nearby.
+</p>
+<button onclick="medicine()">Find Pharmacy</button>
+</div>
+
+</div>
+
+</section>
+
+<!-- DASHBOARD -->
+
+<section class="section" id="dashboard">
+
+<h2>AI Live Emergency Dashboard</h2>
+
+<div class="dashboard">
+
+<div class="status green">
+✅ Ambulances Active : 64
+</div>
+
+<div class="status blue">
+📡 Drones Monitoring Disaster Zones
+</div>
+
+<div class="status orange">
+⚠️ Heavy Traffic Near Emergency Corridors
+</div>
+
+<div class="status red">
+🚨 Flood Risk Elevated Near River Belt
+</div>
+
+<div class="status green">
+🏥 ICU Beds Available : 118
+</div>
+
+<div class="status blue">
+🛰 Satellite Weather Analytics Updated
+</div>
+
+</div>
+
+</section>
+
+<!-- MEDICAL -->
+
+<section class="section" id="medical">
+
+<h2>Digital Emergency Medical Passport</h2>
+
+<form onsubmit="medical(event)">
+
+<input type="text" placeholder="Full Name">
+
+<input type="number" placeholder="Age">
+
+<select>
+<option>Blood Group</option>
+<option>A+</option>
+<option>B+</option>
+<option>O+</option>
+<option>AB+</option>
+<option>A-</option>
+<option>B-</option>
+<option>O-</option>
+<option>AB-</option>
+</select>
+
+<textarea placeholder="Medical Conditions / Allergies"></textarea>
+
+<input type="tel"
+placeholder="Emergency Contact">
+
+<input type="text"
+placeholder="Insurance Information">
+
+<button class="submit-btn">
+Save Medical Passport
+</button>
+
+</form>
+
+</section>
+
+<!-- REPORT -->
+
+<section class="section" id="report">
+
+<h2>Universal Emergency Incident Reporting</h2>
+
+<form onsubmit="report(event)">
+
+<input type="text"
+placeholder="Your Name">
+
+<select id="etype">
+
+<option>Medical Emergency</option>
+<option>Crime</option>
+<option>Fire</option>
+<option>Flood</option>
+<option>Earthquake</option>
+<option>Chemical Leak</option>
+<option>Road Accident</option>
+<option>Missing Person</option>
+<option>Women Safety</option>
+
+</select>
+
+<textarea rows="5"
+placeholder="Describe the incident"></textarea>
+
+<input type="file">
+
+<button class="submit-btn">
+Submit Incident
+</button>
+
+</form>
+
+</section>
+
+<!-- VOLUNTEER -->
+
+<section class="section" id="volunteer">
+
+<h2>Emergency Volunteer Network</h2>
+
+<form onsubmit="volunteer(event)">
+
+<input type="text"
+placeholder="Volunteer Name">
+
+<input type="text"
+placeholder="Skills">
+
+<input type="tel"
+placeholder="Phone Number">
+
+<input type="text"
+placeholder="City">
+
+<select>
+<option>Volunteer Type</option>
+<option>Medical Volunteer</option>
+<option>Rescue Volunteer</option>
+<option>Disaster Volunteer</option>
+<option>Mental Health Volunteer</option>
+</select>
+
+<button class="submit-btn">
+Join Volunteer Network
+</button>
+
+</form>
+
+</section>
+
+<!-- CONTACTS -->
+
+<section class="section" id="contacts">
+
+<h2>National Emergency Contacts</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚨 National Emergency</h3>
+<p>112</p>
+</div>
+
+<div class="card">
+<h3>👩 Women Helpline</h3>
+<p>1091</p>
+</div>
+
+<div class="card">
+<h3>👶 Child Helpline</h3>
+<p>1098</p>
+</div>
+
+<div class="card">
+<h3>🌊 Disaster Response</h3>
+<p>108</p>
+</div>
+
+<div class="card">
+<h3>🧠 Mental Health Support</h3>
+<p>1800-599-0019</p>
+</div>
+
+<div class="card">
+<h3>🚗 Highway Emergency</h3>
+<p>1033</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>🚨 Hyper Emergency Command Center</h2>
+
+<p>
+Advanced AI Integrated Emergency Protection Platform
+</p>
+
+<p>
+© 2026 Hyper Emergency System
+</p>
+
+</footer>
+
+<script>
+
+function sos(){
+alert("🚨 GLOBAL SOS ACTIVATED");
+window.location.href="tel:112";
+}
+
+function ambulance(){alert("🚑 Ambulance Dispatched");}
+function hospital(){alert("🏥 Checking ICU & Oxygen");}
+function crime(){alert("👮 Crime Unit Alerted");}
+function fire(){alert("🔥 Fire Rescue Activated");}
+function flood(){alert("🌊 Flood Rescue Activated");}
+function earthquake(){alert("🌍 Earthquake Support Enabled");}
+function cyclone(){alert("🌪 Cyclone Teams Activated");}
+function mental(){alert("🧠 Mental Support Connected");}
+function blood(){alert("🩸 Searching Donors");}
+
+function gps(){
+
+if(navigator.geolocation){
+
+navigator.geolocation.getCurrentPosition(
+
+function(position){
+
+alert(
+"📍 GPS SHARED\nLatitude : "
++ position.coords.latitude +
+"\nLongitude : "
++ position.coords.longitude);
+
+});
+
+}
+
+}
+
+function road(){alert("🚗 Road Rescue Activated");}
+function animal(){alert("🐾 Animal Rescue Alerted");}
+function power(){alert("⚡ Electrical Hazard Reported");}
+function chemical(){alert("☢ Chemical Leak Emergency Activated");}
+function drone(){alert("📡 Emergency Drones Activated");}
+function missing(){alert("🚨 Missing Person Search Started");}
+function child(){alert("🧒 Child Protection Activated");}
+function women(){alert("👩 Women Safety Alert Activated");}
+function satellite(){alert("🛰 Satellite Analytics Loading");}
+
+function medicine(){
+
+window.open(
+"https://www.google.com/maps/search/pharmacy+near+me");
+
+}
+
+function medical(event){
+
+event.preventDefault();
+
+alert("✅ Medical Passport Saved");
+
+}
+
+function report(event){
+
+event.preventDefault();
+
+let type=document.getElementById("etype").value;
+
+alert(
+"🚨 Emergency Incident Submitted\nType : " + type);
+
+}
+
+function volunteer(event){
+
+event.preventDefault();
+
+alert("✅ Volunteer Joined Successfully");
+
+}
+
+</script>
+
+</body>
+</html>
